@@ -18,7 +18,7 @@ class C4pm < Formula
   end
 
   on_linux do
-    depends_on arch: :x86_64 # no linux-arm64 build yet (b175)
+    depends_on arch: :x86_64 # no linux-arm64 build yet
 
     on_intel do
       url "https://github.com/tgsoon2002/c4pm-releases/releases/download/v#{version}/c4pm-#{version}-linux-x64"
