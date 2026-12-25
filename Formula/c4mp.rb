@@ -3,17 +3,17 @@
 class C4mp < Formula
   desc "Zoomable C4 architecture map you and your AI agents share: plan, code and board"
   homepage "https://github.com/tgsoon2002/c4mp"
-  version "0.13.0"
+  version "0.14.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/tgsoon2002/c4mp-releases/releases/download/v#{version}/c4mp-#{version}-darwin-arm64"
-      sha256 "8019698a77cadefecdb923f167543110f625e72566c7f9369b18628c1d2fb786"
+      sha256 "0128f2e8a865b9d75354c125e0209960c5928aaf59d690fca1a8369594d446ef"
     end
     on_intel do
       url "https://github.com/tgsoon2002/c4mp-releases/releases/download/v#{version}/c4mp-#{version}-darwin-x64"
-      sha256 "b628d0efa8d844ac407af1cb8ecb484472d8f6531136e37a268291bef4bf7e6d"
+      sha256 "18e86010b4226113fa56709aa99852295c15132991632720cc1a78e73b9b662b"
     end
   end
 
@@ -22,7 +22,7 @@ class C4mp < Formula
 
     on_intel do
       url "https://github.com/tgsoon2002/c4mp-releases/releases/download/v#{version}/c4mp-#{version}-linux-x64"
-      sha256 "79f886533e82fa873923005f2e0df36cf89a5e6d1d58c94e5977df8c92d812ad"
+      sha256 "20a08e576def6dfdead9ebd9035ce1ab3ec5d826d5c7dd39de2a6c725c7b4892"
     end
   end
 
